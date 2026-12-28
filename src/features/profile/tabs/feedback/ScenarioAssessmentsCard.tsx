@@ -9,18 +9,17 @@ export interface ScenarioAssessmentsCardProps {
 }
 
 export function ScenarioAssessmentsCard({ student }: ScenarioAssessmentsCardProps) {
-  const { columns, rows } = buildRubricMatrix(student)
+  const { criteria, rows } = buildRubricMatrix(student)
 
   return (
     <SectionCard
       title="Scenario assessments"
       info="The facilitator's rubric for the whole team, scenario by scenario. Hover a level for the reason."
-      fill
     >
-      {columns.length === 0 ? (
+      {rows.length === 0 ? (
         <EmptyState>No assessment yet.</EmptyState>
       ) : (
-        <RubricMatrix columns={columns} rows={rows} />
+        <RubricMatrix criteria={criteria} rows={rows} />
       )}
     </SectionCard>
   )

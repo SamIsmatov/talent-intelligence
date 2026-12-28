@@ -1,4 +1,4 @@
-import type { RubricColumn, RubricRow } from "@/components/visuals/RubricMatrix"
+import type { RubricRow } from "@/components/visuals/RubricMatrix"
 import { snapshot } from "@/data"
 import { runTitle } from "@/domain/runs"
 import { formatDay } from "@/lib/format"
@@ -17,25 +17,21 @@ function criterionTitle(criterion: Criterion): string {
 }
 
 /** The rubric of every assessed scenario of the student, oldest first. */
-export function buildRubricMatrix(student: Student): { columns: RubricColumn[]; rows: RubricRow[] } {
+export function buildRubricMatrix(student: Student): { criteria: string[]; rows: RubricRow[] } {
   const completedCodes = student.history.filter((entry) => entry.completed).map((entry) => entry.runCode)
-  const assessments = snapshot.assessments
+  const levels = snapshot.criteria.filter((criterion) => completedCodes.includes(criterion.runCode))
+  const criteria = [...new Set(levels.map((criterion) => criterion.name))]
+
+  const rows = snapshot.assessments
     .filter((assessment) => completedCodes.includes(assessment.runCode))
     .sort((first, second) => first.assessedOn.localeCompare(second.assessedOn))
-  const criteria = snapshot.criteria.filter((criterion) => completedCodes.includes(criterion.runCode))
-  const names = [...new Set(criteria.map((criterion) => criterion.name))]
-
-  return {
-    columns: assessments.map((assessment) => ({
-      key: assessment.runCode,
-      label: runTitle(assessment.runCode),
-      detail: formatDay(assessment.assessedOn),
-      summary: assessment.summary,
-    })),
-    rows: names.map((name) => ({
-      name,
-      cells: assessments.map(({ runCode }) => {
-        const criterion = criteria.find((item) => item.runCode === runCode && item.name === name)
+    .map(({ runCode, assessedOn, summary }) => ({
+      key: runCode,
+      label: runTitle(runCode),
+      detail: formatDay(assessedOn),
+      summary,
+      cells: criteria.map((name) => {
+        const criterion = levels.find((item) => item.runCode === runCode && item.name === name)
         if (!criterion) return null
         return {
           level: criterion.level,
@@ -43,6 +39,7 @@ export function buildRubricMatrix(student: Student): { columns: RubricColumn[]; 
           title: criterionTitle(criterion),
         }
       }),
-    })),
-  }
+    }))
+
+  return { criteria, rows }
 }

@@ -92,7 +92,7 @@ export function TabView<T extends string>({
           toEdge && "fit:-mb-6 fit:pb-6",
         )}
       >
-        <div className="grid min-w-0 fit:min-h-full">
+        <div className="grid min-w-0 grid-cols-1 fit:min-h-full">
           <SwapView viewKey={value} direction={nav.direction} grow>
             {children}
           </SwapView>

@@ -12,77 +12,66 @@ export interface RubricCell {
   title?: string
 }
 
-export interface RubricColumn {
+export interface RubricRow {
   key: string
   label: string
   detail: string
   summary: string | null
-}
-
-export interface RubricRow {
-  name: string
-  /** one per column */
+  /** one per criterion */
   cells: (RubricCell | null)[]
 }
 
 export interface RubricMatrixProps {
-  columns: RubricColumn[]
+  criteria: string[]
   rows: RubricRow[]
 }
 
-/** Criteria down, scenarios across: shows at a glance what improves from one scenario to the next. */
-export function RubricMatrix({ columns, rows }: RubricMatrixProps) {
+/** Scenarios down, criteria across: read a column to see how one criterion develops. */
+export function RubricMatrix({ criteria, rows }: RubricMatrixProps) {
   return (
-    <div className="flex-1 overflow-x-auto">
+    <div className="overflow-x-auto">
       <div
         role="table"
-        className="grid h-full gap-1"
-        style={{
-          gridTemplateColumns: `minmax(8rem, 13rem) repeat(${columns.length}, minmax(7rem, 1fr))`,
-          gridTemplateRows: "max-content",
-          gridAutoRows: "minmax(2.5rem, 4rem)",
-        }}
+        className="grid gap-1"
+        style={{ gridTemplateColumns: `minmax(9rem, 13rem) repeat(${criteria.length}, minmax(5.5rem, 1fr))` }}
       >
-        <div role="row" className="contents">
-          <span role="columnheader" className="sr-only">
-            Criterion
-          </span>
-          {columns.map((column, index) => (
+        <div role="row" className="col-span-full grid grid-cols-subgrid items-end pb-1">
+          <div role="columnheader">
+            <span className="sr-only">Scenario</span>
+          </div>
+          {criteria.map((criterion) => (
             <div
-              key={column.key}
+              key={criterion}
               role="columnheader"
-              className="flex min-w-0 flex-col items-center pb-1 text-center"
-              style={{ gridColumn: index + 2, gridRow: 1 }}
+              className="px-1 text-center text-xs font-medium text-muted-foreground"
             >
-              <span className="inline-flex max-w-full items-center gap-1">
-                <Text variant="strong" as="span" truncate>
-                  {column.label}
-                </Text>
-                {column.summary && <InfoTip label={`Summary of ${column.label}`}>{column.summary}</InfoTip>}
-              </span>
-              <Text variant="caption" as="span">
-                {column.detail}
-              </Text>
+              {criterion}
             </div>
           ))}
         </div>
-        {rows.map((row, rowIndex) => (
-          <div key={row.name} role="row" className="contents">
+        {rows.map((row) => (
+          <div key={row.key} role="row" className="col-span-full grid min-h-14 grid-cols-subgrid">
             <div
               role="rowheader"
-              className="sticky left-0 z-10 flex min-w-0 items-center bg-card pr-2 text-sm text-foreground"
-              style={{ gridColumn: 1, gridRow: rowIndex + 2 }}
+              className="sticky left-0 z-10 flex min-w-0 flex-col justify-center bg-card pr-2"
             >
-              {row.name}
+              <span className="flex min-w-0 items-center gap-1">
+                <Text variant="strong" as="span" truncate title={row.label}>
+                  {row.label}
+                </Text>
+                {row.summary && <InfoTip label={`Summary of ${row.label}`}>{row.summary}</InfoTip>}
+              </span>
+              <Text variant="caption" as="span">
+                {row.detail}
+              </Text>
             </div>
             {row.cells.map((cell, index) => (
               <div
-                key={columns[index].key}
+                key={criteria[index]}
                 role="cell"
-                style={{ gridColumn: index + 2, gridRow: rowIndex + 2 }}
                 title={cell?.title}
                 className={cn(
-                  "grid place-items-center rounded-md px-2 text-sm font-medium",
+                  "grid place-items-center rounded-md px-1 text-sm font-medium",
                   cell ? TONE_CLASSES[cell.tone].soft : "bg-hatch",
                 )}
               >

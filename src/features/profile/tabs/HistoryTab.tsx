@@ -9,7 +9,7 @@ export interface HistoryTabProps {
 export function HistoryTab({ student }: HistoryTabProps) {
   return (
     <div className="flex flex-col gap-4">
-      <div className="grid grow">
+      <div className="grid grow grid-cols-1">
         <ProgressOverTimeCard student={student} />
       </div>
       <ScenariosHistoryCard student={student} />

@@ -14,9 +14,7 @@ export function FeedbackTab({ student }: FeedbackTabProps) {
         <DevelopmentGoalsCard student={student} />
         <MentorFeedbackCard />
       </div>
-      <div className="grid grow">
-        <ScenarioAssessmentsCard student={student} />
-      </div>
+      <ScenarioAssessmentsCard student={student} />
     </div>
   )
 }

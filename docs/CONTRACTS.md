@@ -214,7 +214,7 @@ Series keys must be safe CSS names (`run0`, `active`).
 
 ```tsx
 <SkillMatrix columns={{ key: string; label: string; title?: string }[]} groups={{ title: ReactNode; rows: { key: string; label: ReactNode; values: (number | null)[] }[] }[]}>
-<RubricMatrix columns={{ key: string; label: string; detail: string; summary: string | null }[]} rows={{ name: string; cells: ({ level: string; tone: Tone; title?: string } | null)[] }[]}>
+<RubricMatrix criteria={string[]} rows={{ key: string; label: string; detail: string; summary: string | null; cells: ({ level: string; tone: Tone; title?: string } | null)[] }[]}>
    // square cells (size-10); one block per group, blocks sit next to each other and wrap, so the full width is used; column names on each block
 <SprintProgress rows={ScenarioProgress[]}>     // one row per scenario; sprints run left to right in equal columns, each a horizontal bar 0-100 with its value; the change at the end
 <ScheduleRow label={ReactNode} schedule={NonNullable<ReturnType<typeof schedule>>} note?={string}>   // progress bar with a mark for the time elapsed, and the status in words

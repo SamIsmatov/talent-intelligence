@@ -78,7 +78,7 @@ export function SwapView({ viewKey, direction = 0, children, grow = false }: Swa
         style={animating && !reduced ? { height: heightMV } : undefined}
         className={cn(
           "relative min-w-0",
-          grow ? "grid" : "h-full min-h-0",
+          grow ? "grid grid-cols-1" : "h-full min-h-0",
           animating ? "overflow-hidden" : "overflow-x-clip",
         )}
       >
@@ -91,7 +91,7 @@ export function SwapView({ viewKey, direction = 0, children, grow = false }: Swa
             initial="enter"
             animate="shown"
             exit="exit"
-            className={grow ? "grid min-w-0" : "h-full min-h-0 min-w-0"}
+            className={grow ? "grid min-w-0 grid-cols-1" : "h-full min-h-0 min-w-0"}
           >
             {children}
           </motion.div>
