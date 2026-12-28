@@ -9,7 +9,7 @@ export interface SkillsTabProps {
 
 export function SkillsTab({ student }: SkillsTabProps) {
   return (
-    <div className="flex flex-col gap-4 fit:min-h-full">
+    <div className="flex flex-col gap-4">
       <div className="grid grid-cols-1 gap-4 @2xl:grid-cols-2">
         <SkillAreasCard student={student} />
         <SkillProfileCard student={student} />

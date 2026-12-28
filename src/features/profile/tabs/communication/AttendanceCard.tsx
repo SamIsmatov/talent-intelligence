@@ -18,7 +18,7 @@ export function AttendanceCard({ student }: AttendanceCardProps) {
       {runs.length === 0 ? (
         <EmptyState>No meetings yet.</EmptyState>
       ) : (
-        <div className="flex flex-col gap-3">
+        <div className="flex flex-col gap-2">
           {runs.map((entry) => (
             <ProgressRow
               key={entry.runCode}
@@ -26,6 +26,7 @@ export function AttendanceCard({ student }: AttendanceCardProps) {
               value={entry.attendance == null ? null : entry.attendance * 100}
               display={formatPercent(entry.attendance)}
               tone="teal"
+              size="thick"
             />
           ))}
         </div>

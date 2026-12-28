@@ -9,12 +9,13 @@ export interface SwapViewProps {
   viewKey: string
   direction?: SwapDirection
   children: ReactNode
-  className?: string
+  /** fill the space, but grow with content that is taller */
+  grow?: boolean
 }
 
 const useIsomorphicLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect
 
-export function SwapView({ viewKey, direction = 0, children, className }: SwapViewProps) {
+export function SwapView({ viewKey, direction = 0, children, grow = false }: SwapViewProps) {
   const reduced = Boolean(useReducedMotionConfig())
   const containerRef = useRef<HTMLDivElement>(null)
   const panelRef = useRef<HTMLDivElement>(null)
@@ -76,9 +77,9 @@ export function SwapView({ viewKey, direction = 0, children, className }: SwapVi
         // Only while it moves: a fixed "auto" here would beat `h-full` and let the content grow out of its area.
         style={animating && !reduced ? { height: heightMV } : undefined}
         className={cn(
-          "relative h-full min-h-0 min-w-0",
+          "relative min-w-0",
+          grow ? "grid" : "h-full min-h-0",
           animating ? "overflow-hidden" : "overflow-x-clip",
-          className,
         )}
       >
         <AnimatePresence mode="popLayout" initial={false} custom={direction}>
@@ -90,7 +91,7 @@ export function SwapView({ viewKey, direction = 0, children, className }: SwapVi
             initial="enter"
             animate="shown"
             exit="exit"
-            className="h-full min-h-0 min-w-0"
+            className={grow ? "grid min-w-0" : "h-full min-h-0 min-w-0"}
           >
             {children}
           </motion.div>

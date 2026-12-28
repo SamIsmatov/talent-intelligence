@@ -1,8 +1,8 @@
-import { ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react"
+import { ArrowLeft, ChevronLeft, ChevronRight, Search } from "lucide-react"
 import { useNavigate } from "react-router-dom"
+import { SectionCard } from "@/components/cards/SectionCard"
 import { IconLink } from "@/components/entities/IconLink"
 import { StudentPicker } from "@/components/entities/StudentPicker"
-import { Toolbar } from "@/components/layout/Toolbar"
 import { Text } from "@/components/text/Text"
 import { paths } from "@/config/paths"
 import { getProfileNavigation, studentsByName } from "@/features/profile/lib/profileNavigation"
@@ -19,29 +19,33 @@ export function ProfileNav({ student }: ProfileNavProps) {
   const { previous, next, positionText } = getProfileNavigation(student, filters)
 
   return (
-    <Toolbar>
-      <IconLink icon={ArrowLeft} label="All students" to={paths.students} viewTransition />
-      <StudentPicker
-        label="Student"
-        students={studentsByName()}
-        value={student}
-        onChange={(picked) => navigate(paths.student(picked.id))}
-      />
-      <div className="ml-auto flex items-center gap-1">
-        <Text variant="muted" as="span">
-          {positionText}
-        </Text>
-        <IconLink
-          icon={ChevronLeft}
-          label={previous ? `Previous: ${previous.name}` : "No previous student"}
-          to={previous && paths.student(previous.id)}
-        />
-        <IconLink
-          icon={ChevronRight}
-          label={next ? `Next: ${next.name}` : "No next student"}
-          to={next && paths.student(next.id)}
+    <SectionCard>
+      <div className="flex flex-1 items-center justify-between gap-4">
+        <IconLink icon={ArrowLeft} label="All students" to={paths.students} viewTransition />
+        <div className="flex items-center gap-1">
+          <IconLink
+            icon={ChevronLeft}
+            label={previous ? `Previous: ${previous.name}` : "No previous student"}
+            to={previous && paths.student(previous.id)}
+          />
+          <Text variant="muted" as="span">
+            {positionText}
+          </Text>
+          <IconLink
+            icon={ChevronRight}
+            label={next ? `Next: ${next.name}` : "No next student"}
+            to={next && paths.student(next.id)}
+          />
+        </div>
+        <StudentPicker
+          key={student.id}
+          label="Find student"
+          icon={Search}
+          students={studentsByName()}
+          value={null}
+          onChange={(picked) => navigate(paths.student(picked.id))}
         />
       </div>
-    </Toolbar>
+    </SectionCard>
   )
 }

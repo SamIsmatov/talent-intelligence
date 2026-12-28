@@ -33,6 +33,8 @@ export const SWAP_VARIANTS: Variants = {
     y: 0,
     filter: "blur(0px)",
     clipPath: "inset(0% 0% 0% 0%)",
+    // A clip that stays would cut off everything taller than the panel.
+    transitionEnd: { clipPath: "none" },
     transition: ENTER_TRANSITION,
   },
   exit: (direction: SwapDirection) => ({
@@ -46,13 +48,12 @@ export const SWAP_VARIANTS: Variants = {
 }
 
 export const SWAP_INSTANT_VARIANTS: Variants = {
-  enter: { opacity: 1, x: 0, y: 0, filter: "blur(0px)", clipPath: "inset(0% 0% 0% 0%)" },
+  enter: { opacity: 1, x: 0, y: 0, filter: "blur(0px)" },
   shown: {
     opacity: 1,
     x: 0,
     y: 0,
     filter: "blur(0px)",
-    clipPath: "inset(0% 0% 0% 0%)",
     transition: INSTANT_TRANSITION,
   },
   exit: { opacity: 0, transition: INSTANT_TRANSITION },

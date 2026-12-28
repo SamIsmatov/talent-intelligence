@@ -9,7 +9,7 @@ export interface FeedbackTabProps {
 
 export function FeedbackTab({ student }: FeedbackTabProps) {
   return (
-    <div className="flex flex-col gap-4 fit:min-h-full">
+    <div className="flex flex-col gap-4">
       <div className="grid grid-cols-1 gap-4 @2xl:grid-cols-2">
         <DevelopmentGoalsCard student={student} />
         <MentorFeedbackCard />

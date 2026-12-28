@@ -1,4 +1,5 @@
 import type { CategoryBarDatum } from "@/components/charts/CategoryBarChart"
+import type { PickerGroup } from "@/components/data-display/MultiPicker"
 import type { SkillMatrixColumn } from "@/components/visuals/SkillMatrix"
 import { snapshot } from "@/data"
 import { ALL_TEAMS, runStatusLabel } from "@/domain/runs"
@@ -211,4 +212,52 @@ export function buildTeamMatrixSections(
       }
     }),
   }))
+}
+
+const teamKey = (teamCode: string) => `team:${teamCode}`
+const studentKey = (student: Student) => `student:${student.id}`
+
+/** What can be picked in the matrix: whole teams, or single students. */
+export function teamMatrixOptions(sections: TeamMatrixSection[]): PickerGroup[] {
+  const shown = sections.filter((section) => section.rows.length > 0)
+  const students = new Map<string, { student: Student; teams: string[] }>()
+  for (const section of shown) {
+    for (const { student } of section.rows) {
+      const teams = students.get(student.id)?.teams ?? []
+      students.set(student.id, { student, teams: [...teams, section.teamCode] })
+    }
+  }
+
+  return [
+    {
+      value: "Teams",
+      items: shown.map((section) => ({
+        value: teamKey(section.teamCode),
+        label: section.title,
+        hint: plural(section.rows.length, "student"),
+      })),
+    },
+    {
+      value: "Students",
+      items: [...students.values()]
+        .sort((first, second) => first.student.name.localeCompare(second.student.name))
+        .map(({ student, teams }) => ({
+          value: studentKey(student),
+          label: student.name,
+          hint: teams.join(", "),
+        })),
+    },
+  ]
+}
+
+/** A picked team shows all its students, a picked student shows in every team they were in. */
+export function pickFromTeamMatrix(sections: TeamMatrixSection[], picked: string[]): TeamMatrixSection[] {
+  if (picked.length === 0) return sections
+  return sections
+    .map((section) =>
+      picked.includes(teamKey(section.teamCode))
+        ? section
+        : { ...section, rows: section.rows.filter((row) => picked.includes(studentKey(row.student))) },
+    )
+    .filter((section) => section.rows.length > 0)
 }

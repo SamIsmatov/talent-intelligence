@@ -22,6 +22,9 @@ const KPI_ROW: SkeletonRow = {
   cells: repeat(6, { body: "kpi" }),
 }
 
+/** Pages without a bar under the title. */
+export const PAGES_WITHOUT_BAR: PageKey[] = ["profile", "assistant"]
+
 /** The shape of each page: change it together with the grid of the page. */
 export const SKELETON_LAYOUTS: Record<PageKey, SkeletonRow[]> = {
   overview: [
@@ -50,7 +53,7 @@ export const SKELETON_LAYOUTS: Record<PageKey, SkeletonRow[]> = {
     },
   ],
   profile: [
-    { className: "", cells: [{ body: "person" }] },
+    { className: "md:grid-cols-[minmax(0,1fr)_300px]", cells: [{ body: "person" }, { body: "person" }] },
     {
       className: "flex-1 md:grid-cols-[280px_minmax(0,1fr)]",
       cells: [

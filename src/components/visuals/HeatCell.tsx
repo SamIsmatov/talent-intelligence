@@ -65,7 +65,7 @@ export function HeatCell({
       animate={{ opacity: 1, scale: isHovered && !reduced ? 1.12 : 1 }}
       transition={transition}
       className={cn(
-        "grid size-10 place-items-center rounded-md text-xs",
+        "grid aspect-square max-h-16 w-full place-items-center rounded-md text-sm",
         cellClass,
         isHovered && "relative z-10 shadow-sm",
       )}

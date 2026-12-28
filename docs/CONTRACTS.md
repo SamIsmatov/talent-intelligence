@@ -159,7 +159,7 @@ usePreferencesStore.ts // { theme: "light" | "dark"; sidebarOpen: boolean; toggl
 <TextLink to children>   // every in-app text link; StudentLink and TeamLink use it
 <StudentAvatar name size?="xs" | "sm" | "lg" active?={boolean}>   // active: halo around the picture (blue running, grey not)
 <StudentLink student>   <TeamLink code>   <TeamLinks codes>
-<StudentPicker label students={Student[]} value={Student | null} onChange(student: Student)>   // button that opens a searchable list; value null shows "add"
+<StudentPicker label students={Student[]} value={Student | null} icon? onChange(student: Student)>   // button that opens a searchable list; value null shows "add"
 <IconLink icon={LucideIcon} label to={string | null}>   // icon button that links; label on hover; disabled when to is null
 ```
 
@@ -175,18 +175,19 @@ type TableSort = { key: string; direction: "asc" | "desc" } | null    // null = 
 <DataTable columns={DataColumn<Row>[]} rows={Row[]} rowKey={(row) => string} emptyText? sort?={TableSort} onSortChange?={(sort: TableSort) => void} defaultSort?={TableSort}>
    // without sort/onSortChange it keeps its own state. Press: first direction, other direction, back to the order of `rows`
 <FactGrid facts={{ label: string; value: ReactNode; detail?: ReactNode; title?: string }[]} columns?={2 | 3 | 4} compact?>  // value, label, detail
-<ProgressRow label={ReactNode} hint?={string} value={number | null} display?={ReactNode} tone?="info">  // value 0-100; display defaults to the rounded number or NotAvailable
+<ProgressRow label={ReactNode} hint?={string} value={number | null} display?={ReactNode} tone?="info" size?="thin" | "thick" | "fill">  // value 0-100; display defaults to the rounded number or NotAvailable
 <ItemList children emptyText?>   <ItemRow title={ReactNode} detail?={ReactNode} trailing?={ReactNode}>
 <SelectableRow title={ReactNode} detail?={ReactNode} trailing?={ReactNode} selected onSelect>
 <BulletList items={ReactNode[]}>   <EmptyState children>   <NotAvailable children?="n/a" title?>
 <Disclosure title={string} defaultOpen? children>
 <SegmentedControl<T extends string> label={string} options={{ value: T; label: string }[]} value onChange(value: T)>  // label = aria-label
-<TabView<T extends string> label tabs={{ value: T; label: string }[]} value onChange(value: T) resetKey?={string} children>
+<TabView<T extends string> label tabs={{ value: T; label: string }[]} value onChange(value: T) resetKey?={string} toEdge? children>
    // tab list plus the panel of the open tab; the panel is a `@container`, scrolls in fit mode, and goes back to the top when value or resetKey changes
 <TargetRow label={string} value={number | null} target={number} max?={100} display={string} met={boolean}>   // bar with a mark at the target; success when met, info when not
 <OptionMenu<T extends string> label={string} hideLabel? options={{ value: T; label: string; count?: number; hint?: string }[]} value onChange(value: T)>   // button "label: current" that opens a list
 <ToneLegend items={{ label: string; tone: Tone }[]}>
-<KpiBars student codes={string[]}>   // KPI scores as bars, best first; the definition is behind the info icon
+<KpiBars student codes={string[]} compact?>   // KPI scores as bars, best first; the definition is behind the info icon
+<MultiPicker label groups={{ value: string; items: { value: string; label: string; hint?: string }[] }[]} value={string[]} onChange>   // button that opens a searchable list with ticks; empty = all
 <SkillList skills={SkillScore[]} emptyText>  // area, "group · weight% · KPIs ...", ScoreBadge
 <IconFact icon={LucideIcon} children>     // icon + inline content
 <InfoTip label={string} children>         // info icon; the explanation opens on hover, focus or tap
@@ -213,6 +214,7 @@ Series keys must be safe CSS names (`run0`, `active`).
 
 ```tsx
 <SkillMatrix columns={{ key: string; label: string; title?: string }[]} groups={{ title: ReactNode; rows: { key: string; label: ReactNode; values: (number | null)[] }[] }[]}>
+<RubricMatrix columns={{ key: string; label: string; detail: string; summary: string | null }[]} rows={{ name: string; cells: ({ level: string; tone: Tone; title?: string } | null)[] }[]}>
    // square cells (size-10); one block per group, blocks sit next to each other and wrap, so the full width is used; column names on each block
 <SprintProgress rows={ScenarioProgress[]}>     // one row per scenario; sprints run left to right in equal columns, each a horizontal bar 0-100 with its value; the change at the end
 <ScheduleRow label={ReactNode} schedule={NonNullable<ReturnType<typeof schedule>>} note?={string}>   // progress bar with a mark for the time elapsed, and the status in words
@@ -231,7 +233,7 @@ Series keys must be safe CSS names (`run0`, `active`).
 
 ```tsx
 <AnimatedNumber value={number | null} digits?={0} suffix?={string}>        // rolls to a new value; null -> NotAvailable; screen readers get the final value only
-<SwapView viewKey={string} direction?={1 | -1 | 0} children>               // old content leaves, new content comes in from the other side, height follows; 0 = up and down
+<SwapView viewKey={string} direction?={1 | -1 | 0} grow? children>               // old content leaves, new content comes in from the other side, height follows; 0 = up and down
 <MotionList items={T[]} itemKey={(item) => string} render={(item, index) => ReactNode} className?={string} as?="ul" | "div">   // items enter one after another, leave, and change place
 <Reveal index?={number} children className?={string}>                      // a card rises into place on the first load of a page
 <GrowBar percent={number} tone={Tone} className?={string} children?>       // the filled part of any bar

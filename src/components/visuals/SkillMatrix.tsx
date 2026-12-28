@@ -34,7 +34,7 @@ function getGroupKey(group: SkillMatrixGroup, index: number): string {
 
 /**
  * Grouped skill matrix: each group renders its own block with square cells; blocks wrap
- * to fill wide screens while extra width expands the name column and narrow screens scroll
+ * to fill wide screens while cells grow with the width and narrow screens scroll
  * horizontally with a sticky name column.
  */
 export function SkillMatrix({ columns, groups }: SkillMatrixProps) {
@@ -53,7 +53,7 @@ export function SkillMatrix({ columns, groups }: SkillMatrixProps) {
     return <EmptyState>No data available.</EmptyState>
   }
 
-  const minBlockRem = Math.max(18, columns.length * 2.75 + 5.25)
+  const minBlockRem = Math.max(18, columns.length * 2.75 + 8)
   const entries = visibleGroups.map((group, index) => ({
     key: getGroupKey(group, index),
     group,

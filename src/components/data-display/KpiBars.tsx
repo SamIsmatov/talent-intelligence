@@ -7,16 +7,18 @@ import { ProgressRow } from "./ProgressRow"
 export interface KpiBarsProps {
   student: Student
   codes: string[]
+  /** bars of one fixed height, for short lists side by side */
+  compact?: boolean
 }
 
 /** KPI scores as bars, best first. What a KPI measures is behind its info icon. */
-export function KpiBars({ student, codes }: KpiBarsProps) {
+export function KpiBars({ student, codes, compact = false }: KpiBarsProps) {
   const rows = codes
     .map((code) => ({ code, score: kpiScore(student, code), definition: snapshot.kpis[code] }))
     .sort((first, second) => (second.score ?? -1) - (first.score ?? -1))
 
   return (
-    <div className="flex flex-1 flex-col justify-evenly gap-3">
+    <div className="flex flex-1 flex-col gap-2">
       {rows.map(({ code, score, definition }) => (
         <ProgressRow
           key={code}
@@ -35,6 +37,7 @@ export function KpiBars({ student, codes }: KpiBarsProps) {
             </span>
           }
           value={score}
+          size={compact ? "thick" : "fill"}
           tone={score != null && score < 50 ? "danger" : "info"}
         />
       ))}

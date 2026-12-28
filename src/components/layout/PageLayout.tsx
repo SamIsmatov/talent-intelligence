@@ -62,7 +62,7 @@ export function PageLayout({
           ref={bodyRef}
           className={cn(
             "-m-1 grid min-h-0 min-w-0 grid-cols-1 gap-4 p-1 *:min-h-0 *:min-w-0",
-            isFit && "fit:min-h-0 fit:flex-1 fit:overflow-auto",
+            isFit && "fit:-mb-6 fit:min-h-0 fit:flex-1 fit:overflow-auto fit:pb-6",
             className,
           )}
         >

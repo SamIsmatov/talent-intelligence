@@ -18,7 +18,7 @@ export function SkillEvidenceCard({ student }: SkillEvidenceCardProps) {
               <Heading level="sub">{skill.area}</Heading>
               <ScoreBadge value={skill.score} />
             </div>
-            <KpiBars student={student} codes={Object.keys(skill.evidence)} />
+            <KpiBars student={student} codes={Object.keys(skill.evidence)} compact />
           </div>
         ))}
       </div>

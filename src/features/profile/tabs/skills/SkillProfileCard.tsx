@@ -12,7 +12,7 @@ export function SkillProfileCard({ student }: SkillProfileCardProps) {
       <SkillRadarChart
         data={student.skills.map((skill) => ({ label: skill.area, value: skill.score }))}
         label="Skill profile"
-        height="lg"
+        height="tall"
       />
     </SectionCard>
   )

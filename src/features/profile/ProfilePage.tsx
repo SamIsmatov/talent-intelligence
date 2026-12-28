@@ -32,21 +32,22 @@ export function ProfilePage() {
   }
 
   return (
-    <PageLayout
-      page="profile"
-      toolbar={<ProfileNav student={student} />}
-      className="fit:grid-rows-[minmax(0,1fr)]"
-    >
+    <PageLayout page="profile" className="fit:grid-rows-[max-content_minmax(0,1fr)]">
+      <div className="grid min-w-0 grid-cols-1 gap-4 md:grid-cols-[minmax(0,1fr)_max-content]">
+        <SwapView viewKey={student.id} direction={transition.direction}>
+          <ProfileIdentityCard student={student} />
+        </SwapView>
+        <div className="order-first md:order-none">
+          <ProfileNav student={student} />
+        </div>
+      </div>
       <div className="grid min-h-0 min-w-0 fit:h-full *:min-h-0 *:fit:h-full">
         <SwapView viewKey={student.id} direction={transition.direction}>
-          <div className="grid min-h-0 min-w-0 grid-cols-1 gap-4 fit:h-full fit:grid-rows-[auto_minmax(0,1fr)]">
-            <ProfileIdentityCard student={student} />
-            <div className="grid min-h-0 min-w-0 grid-cols-1 gap-4 fit:grid-cols-[280px_minmax(0,1fr)] fit:grid-rows-[minmax(0,1fr)]">
-              <div className="min-h-0 fit:h-full">
-                <ProfileSummaryCard key={student.id} student={student} />
-              </div>
-              <ProfileTabs student={student} />
+          <div className="grid min-h-0 min-w-0 grid-cols-1 gap-4 fit:h-full fit:grid-cols-[280px_minmax(0,1fr)] fit:grid-rows-[minmax(0,1fr)]">
+            <div className="min-h-0 fit:h-full">
+              <ProfileSummaryCard key={student.id} student={student} />
             </div>
+            <ProfileTabs student={student} />
           </div>
         </SwapView>
       </div>

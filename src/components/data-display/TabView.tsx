@@ -16,6 +16,8 @@ export interface TabViewProps<T extends string> {
   value: T
   onChange: (value: T) => void
   resetKey?: string
+  /** the panel scrolls down to the edge of the window, through the page padding */
+  toEdge?: boolean
   children?: ReactNode
 }
 
@@ -25,6 +27,7 @@ export function TabView<T extends string>({
   value,
   onChange,
   resetKey,
+  toEdge = false,
   children,
 }: TabViewProps<T>) {
   const panelRef = useRef<HTMLDivElement>(null)
@@ -84,10 +87,13 @@ export function TabView<T extends string>({
       <TabsContent
         ref={panelRef}
         value={value}
-        className="@container -m-1 min-h-0 min-w-0 p-1 focus-visible:rounded-md focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring fit:overflow-auto"
+        className={cn(
+          "@container -m-1 min-h-0 min-w-0 p-1 focus-visible:rounded-md focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring fit:overflow-auto",
+          toEdge && "fit:-mb-6 fit:pb-6",
+        )}
       >
-        <div className="min-w-0 fit:h-full">
-          <SwapView viewKey={value} direction={nav.direction}>
+        <div className="grid min-w-0 fit:min-h-full">
+          <SwapView viewKey={value} direction={nav.direction} grow>
             {children}
           </SwapView>
         </div>

@@ -25,6 +25,7 @@ export function ProfileTabs({ student }: ProfileTabsProps) {
       value={activeTab}
       onChange={(tab) => setView({ profileTab: tab })}
       resetKey={student.id}
+      toEdge
     >
       {activeTab === "overview" && <OverviewTab student={student} />}
       {activeTab === "skills" && <SkillsTab student={student} />}

@@ -22,6 +22,8 @@ const REVEAL_VISIBLE = {
   y: 0,
   scale: 1,
   clipPath: "inset(0% 0% 0% 0%)",
+  // A clip that stays would cut off content taller than its place.
+  transitionEnd: { clipPath: "none" },
 }
 
 export function Reveal({ index, children, className }: RevealProps) {

@@ -18,34 +18,32 @@ export function SkillAreasCard({ student }: SkillAreasCardProps) {
       title="Scores"
       info="0 to 100, from completed scenarios. n/a means not assessed. The groups make up the KPI index, with the weights shown."
     >
-      <div className="flex flex-1 flex-col justify-between gap-4">
-        <div className="flex flex-1 flex-col justify-evenly gap-2">
-          {student.skills.map((skill) => (
+      <div className="flex flex-1 flex-col gap-1.5">
+        {student.skills.map((skill) => (
+          <ProgressRow
+            key={skill.area}
+            label={skill.area}
+            value={skill.score}
+            display={skill.score == null ? <NotAvailable /> : formatNumber(skill.score)}
+            tone={skillBarTone(skill.score)}
+            size="fill"
+          />
+        ))}
+        <Heading level="sub">Groups</Heading>
+        {SKILL_GROUPS.map((group) => {
+          const groupScore = student.groups[group]
+          return (
             <ProgressRow
-              key={skill.area}
-              label={skill.area}
-              value={skill.score}
-              display={skill.score == null ? <NotAvailable /> : formatNumber(skill.score)}
-              tone={skillBarTone(skill.score)}
+              key={group}
+              label={group}
+              hint={`${snapshot.weights[group]}%`}
+              value={groupScore}
+              display={groupScore == null ? <NotAvailable /> : formatNumber(groupScore)}
+              tone={skillBarTone(groupScore)}
+              size="fill"
             />
-          ))}
-        </div>
-        <div className="flex flex-1 flex-col justify-evenly gap-2">
-          <Heading level="sub">Groups</Heading>
-          {SKILL_GROUPS.map((group) => {
-            const groupScore = student.groups[group]
-            return (
-              <ProgressRow
-                key={group}
-                label={group}
-                hint={`${snapshot.weights[group]}%`}
-                value={groupScore}
-                display={groupScore == null ? <NotAvailable /> : formatNumber(groupScore)}
-                tone={skillBarTone(groupScore)}
-              />
-            )
-          })}
-        </div>
+          )
+        })}
       </div>
     </SectionCard>
   )

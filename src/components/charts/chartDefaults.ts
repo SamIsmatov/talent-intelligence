@@ -1,7 +1,7 @@
 import { useReducedMotion } from "motion/react"
 import { EASE } from "@/lib/motion"
 
-export type ChartHeight = "fill" | "sm" | "md" | "lg"
+export type ChartHeight = "fill" | "tall" | "sm" | "md" | "lg"
 
 export const CHART_ANIMATION_DURATION = 600
 export const CHART_TOOLTIP_DURATION = 180
@@ -36,6 +36,7 @@ export function useChartAnimation() {
 
 export const CHART_HEIGHT_CLASS: Record<ChartHeight, string> = {
   fill: "h-full min-h-36",
+  tall: "h-full min-h-80",
   sm: "h-44",
   md: "h-60",
   lg: "h-76",

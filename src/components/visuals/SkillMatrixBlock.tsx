@@ -22,7 +22,7 @@ export function SkillMatrixBlock({ columns, group, groupIndex, animateWave }: Sk
           onPointerLeave={() => setHovered(null)}
           className="grid items-center gap-1 text-xs"
           style={{
-            gridTemplateColumns: `minmax(5.25rem, 1fr) repeat(${columns.length}, 2.5rem)`,
+            gridTemplateColumns: `minmax(8rem, 1.5fr) repeat(${columns.length}, minmax(2.5rem, 1fr))`,
           }}
         >
           <div className="sticky left-0 z-20 h-full bg-card" aria-hidden="true" />
@@ -33,7 +33,7 @@ export function SkillMatrixBlock({ columns, group, groupIndex, animateWave }: Sk
                 key={column.key}
                 title={column.title ?? column.label}
                 className={cn(
-                  "w-10 truncate text-center transition-colors duration-150",
+                  "min-w-0 truncate text-center transition-colors duration-150",
                   isColActive ? "font-semibold text-heading" : "font-medium text-muted-foreground",
                 )}
               >
