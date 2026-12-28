@@ -19,7 +19,7 @@ export function ProgressRow({ label, hint, value, display, tone = "info" }: Prog
 
   return (
     <div className="flex items-center gap-3">
-      <div className="flex w-1/2 max-w-44 shrink-0 flex-wrap items-baseline gap-x-1.5 text-sm">
+      <div className="flex w-1/2 max-w-48 shrink-0 flex-wrap items-baseline gap-x-1.5 text-sm">
         <span className="text-foreground">{label}</span>
         {hint && <span className="text-xs text-muted-foreground">{hint}</span>}
       </div>

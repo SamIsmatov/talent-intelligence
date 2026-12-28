@@ -1,59 +1,35 @@
-import { TonePill } from "@/components/badges/TonePill"
 import { SectionCard } from "@/components/cards/SectionCard"
-import { DataTable } from "@/components/data-display/DataTable"
-import type { DataColumn } from "@/components/data-display/dataColumn"
-import { NotAvailable } from "@/components/data-display/NotAvailable"
+import { EmptyState } from "@/components/data-display/EmptyState"
+import { ProgressRow } from "@/components/data-display/ProgressRow"
 import { runTitle } from "@/domain/runs"
-import { historyNewestFirst, participation } from "@/domain/students"
+import { historyNewestFirst } from "@/domain/students"
 import { formatPercent } from "@/lib/format"
-import type { Student, StudentRun } from "@/types"
+import type { Student } from "@/types"
 
 export interface AttendanceCardProps {
   student: Student
 }
 
 export function AttendanceCard({ student }: AttendanceCardProps) {
-  const columns: DataColumn<StudentRun>[] = [
-    {
-      key: "scenario",
-      header: "Scenario",
-      sortValue: (entry) => runTitle(entry.runCode),
-      cell: (entry) => runTitle(entry.runCode),
-    },
-    {
-      key: "status",
-      header: "Status",
-      nowrap: true,
-      sortValue: (entry) => participation(entry).label,
-      cell: (entry) => {
-        const status = participation(entry)
-        return (
-          <TonePill tone={status.tone} dot>
-            {status.label}
-          </TonePill>
-        )
-      },
-    },
-    {
-      key: "attendance",
-      header: "Attendance",
-      align: "right",
-      sortValue: (entry) => entry.attendance,
-      cell: (entry) =>
-        entry.attendance == null ? <NotAvailable>–</NotAvailable> : formatPercent(entry.attendance),
-    },
-  ]
+  const runs = historyNewestFirst(student).filter((entry) => entry.attendance != null)
 
   return (
-    <SectionCard title="Meeting attendance" info="Presence at team meetings. Not in the score.">
-      <div className="flex flex-col gap-3">
-        <DataTable
-          columns={columns}
-          rows={historyNewestFirst(student)}
-          rowKey={(entry) => entry.runCode}
-          emptyText="No scenario history yet."
-        />
-      </div>
+    <SectionCard title="Attendance" info="Presence at team meetings, by scenario. Not in the score.">
+      {runs.length === 0 ? (
+        <EmptyState>No meetings yet.</EmptyState>
+      ) : (
+        <div className="flex flex-col gap-3">
+          {runs.map((entry) => (
+            <ProgressRow
+              key={entry.runCode}
+              label={runTitle(entry.runCode)}
+              value={entry.attendance == null ? null : entry.attendance * 100}
+              display={formatPercent(entry.attendance)}
+              tone="teal"
+            />
+          ))}
+        </div>
+      )}
     </SectionCard>
   )
 }

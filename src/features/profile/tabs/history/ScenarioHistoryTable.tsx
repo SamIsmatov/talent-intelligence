@@ -9,7 +9,7 @@ import { TextLink } from "@/components/entities/TextLink"
 import { paths } from "@/config/paths"
 import { levelRank } from "@/domain/runs"
 import { INDEX_WEIGHT_LABEL, runResult } from "@/domain/scoring"
-import { participation, roleLabel } from "@/domain/students"
+import { roleLabel } from "@/domain/students"
 import { formatDay } from "@/lib/format"
 import type { Student } from "@/types"
 import { buildScenarioHistoryRows, runStartTime, type ScenarioHistoryRow } from "./scenarioHistory"
@@ -58,22 +58,9 @@ export function ScenarioHistoryTable({ student }: ScenarioHistoryTableProps) {
       cell: ({ run }) => (run ? `${formatDay(run.start)} – ${formatDay(run.end)}` : <NotAvailable />),
     },
     {
-      key: "status",
-      header: "Status",
-      nowrap: true,
-      sortValue: ({ entry }) => participation(entry).label,
-      cell: ({ entry }) => {
-        const status = participation(entry)
-        return (
-          <TonePill tone={status.tone} dot>
-            {status.label}
-          </TonePill>
-        )
-      },
-    },
-    {
       key: "index",
-      header: "Own KPI index",
+      header: "KPI",
+      title: "Own KPI index",
       align: "right",
       nowrap: true,
       sortValue: ({ entry }) => entry.index,
@@ -81,7 +68,8 @@ export function ScenarioHistoryTable({ student }: ScenarioHistoryTableProps) {
     },
     {
       key: "facilitatorIndividual",
-      header: "Facilitator (individual)",
+      header: "Facilitator",
+      title: "Facilitator's individual mark",
       align: "right",
       nowrap: true,
       sortValue: ({ entry }) => student.facilitatorMarks[entry.runCode] ?? null,
@@ -95,7 +83,7 @@ export function ScenarioHistoryTable({ student }: ScenarioHistoryTableProps) {
     },
     {
       key: "score",
-      header: "Scenario score",
+      header: "Score",
       title: `${INDEX_WEIGHT_LABEL.facilitator} facilitator mark + ${INDEX_WEIGHT_LABEL.index} weighted index`,
       align: "right",
       nowrap: true,
@@ -119,7 +107,8 @@ export function ScenarioHistoryTable({ student }: ScenarioHistoryTableProps) {
     },
     {
       key: "facilitatorTeam",
-      header: "Facilitator (team)",
+      header: "Team mark",
+      title: "Facilitator's mark for the whole team, only for context",
       align: "right",
       nowrap: true,
       sortValue: ({ run }) => run?.facilitatorScore ?? null,

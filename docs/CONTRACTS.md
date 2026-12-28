@@ -186,7 +186,7 @@ type TableSort = { key: string; direction: "asc" | "desc" } | null    // null = 
 <TargetRow label={string} value={number | null} target={number} max?={100} display={string} met={boolean}>   // bar with a mark at the target; success when met, info when not
 <OptionMenu<T extends string> label={string} hideLabel? options={{ value: T; label: string; count?: number; hint?: string }[]} value onChange(value: T)>   // button "label: current" that opens a list
 <ToneLegend items={{ label: string; tone: Tone }[]}>
-<KpiTable student codes={string[]}>       // KPI, what it measures, score
+<KpiBars student codes={string[]}>   // KPI scores as bars, best first; the definition is behind the info icon
 <SkillList skills={SkillScore[]} emptyText>  // area, "group · weight% · KPIs ...", ScoreBadge
 <IconFact icon={LucideIcon} children>     // icon + inline content
 <InfoTip label={string} children>         // info icon; the explanation opens on hover, focus or tap

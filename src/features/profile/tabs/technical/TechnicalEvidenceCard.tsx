@@ -1,5 +1,5 @@
 import { SectionCard } from "@/components/cards/SectionCard"
-import { KpiTable } from "@/components/data-display/KpiTable"
+import { KpiBars } from "@/components/data-display/KpiBars"
 import type { Student } from "@/types"
 import { TECHNICAL_KPI_CODES } from "./technicalData"
 
@@ -13,7 +13,7 @@ export function TechnicalEvidenceCard({ student }: TechnicalEvidenceCardProps) {
       title="Technical evidence"
       info="Delivery, quality and review KPIs, averaged over completed scenarios"
     >
-      <KpiTable student={student} codes={TECHNICAL_KPI_CODES} />
+      <KpiBars student={student} codes={TECHNICAL_KPI_CODES} />
     </SectionCard>
   )
 }

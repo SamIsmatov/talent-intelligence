@@ -13,17 +13,13 @@ export function SkillList({ skills, emptyText = "No skill areas." }: SkillListPr
   return (
     <ItemList emptyText={emptyText}>
       {skills.map((skill) => {
-        const groupLabel = skill.group
-          ? `${skill.group} · ${snapshot.weights[skill.group]}%`
-          : "shown, not weighted"
-        const kpiCodes = Object.keys(skill.evidence).join(", ")
-        const detail = kpiCodes ? `${groupLabel} · KPIs ${kpiCodes}` : groupLabel
+        const groupLabel = skill.group ? `${skill.group} · ${snapshot.weights[skill.group]}%` : "not weighted"
 
         return (
           <ItemRow
             key={skill.area}
             title={skill.area}
-            detail={detail}
+            detail={groupLabel}
             trailing={<ScoreBadge value={skill.score} />}
           />
         )

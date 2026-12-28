@@ -1,7 +1,7 @@
+import { ScoreBadge } from "@/components/badges/ScoreBadge"
 import { SectionCard } from "@/components/cards/SectionCard"
-import { Disclosure } from "@/components/data-display/Disclosure"
-import { KpiTable } from "@/components/data-display/KpiTable"
-import { formatNumber } from "@/lib/format"
+import { KpiBars } from "@/components/data-display/KpiBars"
+import { Heading } from "@/components/text/Heading"
 import type { Student } from "@/types"
 
 export interface SkillEvidenceCardProps {
@@ -10,15 +10,16 @@ export interface SkillEvidenceCardProps {
 
 export function SkillEvidenceCard({ student }: SkillEvidenceCardProps) {
   return (
-    <SectionCard title="Evidence behind each score" info="KPI codes from the lab's scoring model">
-      <div className="flex flex-col gap-2">
+    <SectionCard title="Evidence" info="The KPIs behind each skill score, from the lab's scoring model.">
+      <div className="grid grid-cols-1 gap-6 @2xl:grid-cols-2">
         {student.skills.map((skill) => (
-          <Disclosure
-            key={`${student.id}:${skill.area}`}
-            title={`${skill.area} · ${skill.score == null ? "Not assessed" : formatNumber(skill.score)}`}
-          >
-            <KpiTable student={student} codes={Object.keys(skill.evidence)} />
-          </Disclosure>
+          <div key={skill.area} className="flex flex-col gap-3">
+            <div className="flex items-center justify-between gap-2">
+              <Heading level="sub">{skill.area}</Heading>
+              <ScoreBadge value={skill.score} />
+            </div>
+            <KpiBars student={student} codes={Object.keys(skill.evidence)} />
+          </div>
         ))}
       </div>
     </SectionCard>

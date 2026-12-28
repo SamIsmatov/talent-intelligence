@@ -1,9 +1,7 @@
 import type { Student } from "@/types"
 import { DevelopmentGoalsCard } from "./feedback/DevelopmentGoalsCard"
-import { ImprovementAreasCard } from "./feedback/ImprovementAreasCard"
 import { MentorFeedbackCard } from "./feedback/MentorFeedbackCard"
 import { ScenarioAssessmentsCard } from "./feedback/ScenarioAssessmentsCard"
-import { StrengthsCard } from "./feedback/StrengthsCard"
 
 export interface FeedbackTabProps {
   student: Student
@@ -11,14 +9,14 @@ export interface FeedbackTabProps {
 
 export function FeedbackTab({ student }: FeedbackTabProps) {
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 fit:min-h-full">
       <div className="grid grid-cols-1 gap-4 @2xl:grid-cols-2">
+        <DevelopmentGoalsCard student={student} />
         <MentorFeedbackCard />
-        <ScenarioAssessmentsCard student={student} />
-        <StrengthsCard student={student} />
-        <ImprovementAreasCard student={student} />
       </div>
-      <DevelopmentGoalsCard student={student} />
+      <div className="grid grow">
+        <ScenarioAssessmentsCard student={student} />
+      </div>
     </div>
   )
 }

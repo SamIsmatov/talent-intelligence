@@ -14,22 +14,24 @@ export interface SkillAreasCardProps {
 
 export function SkillAreasCard({ student }: SkillAreasCardProps) {
   return (
-    <SectionCard title="Skill areas" info="0–100 on completed scenarios. n/a = not assessed, never zero.">
-      <div className="flex flex-col gap-4">
-        <div className="flex flex-col gap-2">
+    <SectionCard
+      title="Scores"
+      info="0 to 100, from completed scenarios. n/a means not assessed. The groups make up the KPI index, with the weights shown."
+    >
+      <div className="flex flex-1 flex-col justify-between gap-4">
+        <div className="flex flex-1 flex-col justify-evenly gap-2">
           {student.skills.map((skill) => (
             <ProgressRow
               key={skill.area}
               label={skill.area}
-              hint={skill.group ?? "not weighted"}
               value={skill.score}
               display={skill.score == null ? <NotAvailable /> : formatNumber(skill.score)}
               tone={skillBarTone(skill.score)}
             />
           ))}
         </div>
-        <div className="flex flex-col gap-2">
-          <Heading level="sub">Weighted groups</Heading>
+        <div className="flex flex-1 flex-col justify-evenly gap-2">
+          <Heading level="sub">Groups</Heading>
           {SKILL_GROUPS.map((group) => {
             const groupScore = student.groups[group]
             return (

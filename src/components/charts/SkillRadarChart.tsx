@@ -95,7 +95,7 @@ export function SkillRadarChart({ data, label, height = "fill" }: SkillRadarChar
 
   return (
     <ChartFrame config={CHART_CONFIG} height={height} label={label}>
-      <RadarChart data={chartData} cx="50%" cy="50%" outerRadius="68%" margin={RADAR_CHART_MARGIN}>
+      <RadarChart data={chartData} cx="50%" cy="50%" outerRadius="80%" margin={RADAR_CHART_MARGIN}>
         <PolarGrid stroke="var(--grid)" />
         <PolarAngleAxis dataKey="label" tick={RADAR_ANGLE_TICK_STYLE} tickLine={false} axisLine={false} />
         <PolarRadiusAxis

@@ -86,7 +86,7 @@ export function TabView<T extends string>({
         value={value}
         className="@container -m-1 min-h-0 min-w-0 p-1 focus-visible:rounded-md focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-ring fit:overflow-auto"
       >
-        <div className="min-w-0">
+        <div className="min-w-0 fit:h-full">
           <SwapView viewKey={value} direction={nav.direction}>
             {children}
           </SwapView>

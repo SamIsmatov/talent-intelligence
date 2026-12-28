@@ -3,10 +3,8 @@ import { SectionCard } from "@/components/cards/SectionCard"
 import { DataTable } from "@/components/data-display/DataTable"
 import type { DataColumn } from "@/components/data-display/dataColumn"
 import { NotAvailable } from "@/components/data-display/NotAvailable"
-import { Heading } from "@/components/text/Heading"
 import { runTitle } from "@/domain/runs"
 import { historyNewestFirst, participation, runKpiScore } from "@/domain/students"
-import { CurrentActivity } from "@/features/profile/components/CurrentActivity"
 import type { Student, StudentRun } from "@/types"
 
 export interface TaskDeliveryCardProps {
@@ -33,21 +31,24 @@ export function TaskDeliveryCard({ student }: TaskDeliveryCardProps) {
     },
     {
       key: "d1",
-      header: "D1 delivered",
+      header: "Delivered",
+      title: "D1: delivered share",
       align: "right",
       sortValue: (entry) => runKpiScore(entry, "D1"),
       cell: (entry) => <ScoreBadge value={runKpiScore(entry, "D1")} />,
     },
     {
       key: "q1",
-      header: "Q1 first-pass",
+      header: "First pass",
+      title: "Q1: tickets approved on the first review",
       align: "right",
       sortValue: (entry) => runKpiScore(entry, "Q1"),
       cell: (entry) => <ScoreBadge value={runKpiScore(entry, "Q1")} />,
     },
     {
       key: "c1",
-      header: "C1 reviews",
+      header: "Reviews",
+      title: "C1: reviews done",
       align: "right",
       sortValue: (entry) => runKpiScore(entry, "C1"),
       cell: (entry) => <ScoreBadge value={runKpiScore(entry, "C1")} />,
@@ -55,19 +56,13 @@ export function TaskDeliveryCard({ student }: TaskDeliveryCardProps) {
   ]
 
   return (
-    <SectionCard title="Task delivery now" info="Board cards on the current scenario">
-      <div className="flex flex-col gap-3">
-        <CurrentActivity student={student} />
-        <div className="flex flex-col gap-2">
-          <Heading level="sub">Per scenario</Heading>
-          <DataTable
-            columns={columns}
-            rows={historyNewestFirst(student)}
-            rowKey={(entry) => entry.runCode}
-            emptyText="No scenario history yet."
-          />
-        </div>
-      </div>
+    <SectionCard title="Delivery by scenario">
+      <DataTable
+        columns={columns}
+        rows={historyNewestFirst(student)}
+        rowKey={(entry) => entry.runCode}
+        emptyText="No scenario history yet."
+      />
     </SectionCard>
   )
 }

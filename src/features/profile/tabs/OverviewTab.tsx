@@ -11,7 +11,7 @@ export interface OverviewTabProps {
 
 export function OverviewTab({ student }: OverviewTabProps) {
   return (
-    <div className="flex flex-col gap-4">
+    <div className="flex flex-col gap-4 fit:min-h-full">
       <SectionCard title="Current activity" info="As of the last board snapshot">
         <CurrentActivity student={student} />
       </SectionCard>

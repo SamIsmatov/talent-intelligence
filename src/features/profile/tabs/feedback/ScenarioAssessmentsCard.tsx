@@ -80,7 +80,7 @@ export function ScenarioAssessmentsCard({ student }: ScenarioAssessmentsCardProp
           <EmptyState>No assessment yet.</EmptyState>
         )}
         {criteria.length > 0 && (
-          <Disclosure key={student.id} title={`Rubric criteria (${criteria.length})`}>
+          <Disclosure key={student.id} title={`Rubric criteria (${criteria.length})`} defaultOpen>
             <DataTable
               columns={columns}
               rows={criteria}

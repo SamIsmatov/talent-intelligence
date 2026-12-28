@@ -42,11 +42,13 @@ export function SprintProgress({ rows }: SprintProgressProps) {
   }
 
   return (
-    <div className="-m-1 overflow-x-auto p-1">
+    <div className="-m-1 min-h-0 flex-1 overflow-x-auto p-1">
       <div
-        className="grid items-center gap-2"
+        className="grid h-full items-center gap-2"
         style={{
           gridTemplateColumns: `minmax(10rem, 14rem) repeat(${sprintNumbers.length}, minmax(4.75rem, 1fr)) 4rem`,
+          gridTemplateRows: "max-content",
+          gridAutoRows: "minmax(min-content, 5rem)",
         }}
       >
         <div className="text-xs font-medium text-muted-foreground">Scenario</div>
@@ -82,7 +84,7 @@ export function SprintProgress({ rows }: SprintProgressProps) {
                     <div
                       key={sprint}
                       title={`Sprint ${sprint}: not available`}
-                      className="grid h-7 place-items-center rounded-md bg-muted text-xs text-muted-foreground"
+                      className="grid h-full max-h-12 min-h-7 place-items-center rounded-md bg-muted text-xs text-muted-foreground"
                     >
                       –
                     </div>
@@ -100,9 +102,11 @@ export function SprintProgress({ rows }: SprintProgressProps) {
                   <div
                     key={sprint}
                     title={`Sprint ${sprint}: ${shown}`}
-                    className="relative h-7 overflow-hidden rounded-md bg-muted"
+                    className="relative h-full max-h-12 min-h-7 overflow-hidden rounded-md bg-muted"
                   >
-                    <GrowBar percent={ready ? clamped : 0} tone={tone} className="h-full rounded-md" />
+                    <div className="absolute inset-0">
+                      <GrowBar percent={ready ? clamped : 0} tone={tone} className="rounded-md" />
+                    </div>
                     <motion.span
                       initial={reduced ? false : { opacity: 0 }}
                       animate={{ opacity: ready ? 1 : 0 }}
