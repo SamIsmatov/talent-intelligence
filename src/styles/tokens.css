@@ -1,0 +1,162 @@
+/* The only file that may contain raw colour values. Change a colour here and it changes everywhere.
+   Tone families: --x (solid mark), --x-soft (background), --x-text (text on soft).
+   There are no borders in this app: --border and --input stay transparent for shadcn files that expect them. */
+
+:root {
+  color-scheme: light;
+  --radius: 0.5rem;
+
+  /* Surfaces and text */
+  --background: #eef2f8;
+  --foreground: #26354a;
+  --card: #ffffff;
+  --card-foreground: #26354a;
+  --popover: #ffffff;
+  --popover-foreground: #26354a;
+  --heading: #123b78;
+  --brand: #123b78;
+  --brand-foreground: #ffffff;
+  --muted: #f3f6fb;
+  --muted-foreground: #66738a;
+  --field: #eaeff7;
+  --field-hover: #dfe7f3;
+  --field-strong: #d3dcea;
+  --skeleton-shine: #f8fafd;
+  --grid: #e3e9f2;
+  --ring: #2868c7;
+
+  /* Actions */
+  --primary: #2868c7;
+  --primary-foreground: #ffffff;
+  --secondary: #eef1f5;
+  --secondary-foreground: #26354a;
+  --accent: #eaf2ff;
+  --accent-foreground: #123b78;
+  --destructive: #a02f35;
+
+  /* Tones */
+  --neutral: #b4bdca;
+  --neutral-soft: #eef1f5;
+  --neutral-text: #5d6a7e;
+  --info: #2868c7;
+  --info-soft: #eaf2ff;
+  --info-text: #2360b8;
+  --success: #25a77a;
+  --success-soft: #e3f5ee;
+  --success-text: #14694c;
+  --warning: #e7a83e;
+  --warning-soft: #fcf1de;
+  --warning-text: #8a590d;
+  --danger: #e2676c;
+  --danger-soft: #fbe7e8;
+  --danger-text: #a02f35;
+  --teal: #17a9a9;
+  --teal-soft: #e1f5f5;
+  --teal-text: #0d6b6b;
+  --purple: #7956c7;
+  --purple-soft: #f0ebfa;
+  --purple-text: #6440b3;
+
+  /* Special fills */
+  --hatch-from: #f3f5f8;
+  --hatch-to: #e9edf2;
+  --demo-from: #fff3e6;
+  --demo-to: #fde3c6;
+  --demo-surface-from: #fffaf3;
+  --demo-surface-to: #fff4e6;
+  --demo-text: #a0521a;
+  --heat: #2868c7;
+  --heat-contrast: #ffffff;
+  --avatar-surface: #dfe3e8;
+  --avatar-suit: #4a5361;
+  --avatar-tie: #2f3640;
+  --avatar-skin: #f7f8fa;
+  --avatar-hair: #4a5361;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --background: #0b111b;
+  --foreground: #d5deea;
+  --card: #121a27;
+  --card-foreground: #d5deea;
+  --popover: #172132;
+  --popover-foreground: #d5deea;
+  --heading: #e4ecf8;
+  --brand: #2868c7;
+  --brand-foreground: #ffffff;
+  --muted: #1a2434;
+  --muted-foreground: #92a0b5;
+  --field: #1f2a3d;
+  --field-hover: #283650;
+  --field-strong: #34435f;
+  --skeleton-shine: #2e3d59;
+  --grid: #243047;
+  --ring: #5b9bf5;
+
+  --primary: #5b9bf5;
+  --primary-foreground: #0b111b;
+  --secondary: #1e2735;
+  --secondary-foreground: #d5deea;
+  --accent: #1a2a44;
+  --accent-foreground: #e4ecf8;
+  --destructive: #f6a3a7;
+
+  --neutral: #5f6d83;
+  --neutral-soft: #1e2735;
+  --neutral-text: #a3afc0;
+  --info: #5b9bf5;
+  --info-soft: #1a2a44;
+  --info-text: #7fb1f8;
+  --success: #34c08e;
+  --success-soft: #12332a;
+  --success-text: #6fd8b0;
+  --warning: #e9b04f;
+  --warning-soft: #3a2d14;
+  --warning-text: #f2c46f;
+  --danger: #ee7a80;
+  --danger-soft: #3e1e23;
+  --danger-text: #f6a3a7;
+  --teal: #2cc2c2;
+  --teal-soft: #103436;
+  --teal-text: #6fdada;
+  --purple: #a083e6;
+  --purple-soft: #2a2145;
+  --purple-text: #bda8f0;
+
+  --hatch-from: #182131;
+  --hatch-to: #1f2a3c;
+  --demo-from: #3a2716;
+  --demo-to: #4a3119;
+  --demo-surface-from: #141922;
+  --demo-surface-to: #1a1d22;
+  --demo-text: #f4b483;
+  --heat: #5b9bf5;
+  --heat-contrast: #0b111b;
+  --avatar-surface: #c9ced6;
+  --avatar-suit: #454d5a;
+  --avatar-tie: #2a3039;
+  --avatar-skin: #f2f4f7;
+  --avatar-hair: #454d5a;
+}
+
+/* shadcn's own names, pointed at the tokens above */
+:root,
+.dark {
+  --border: transparent;
+  --input: transparent;
+  --chart-1: var(--info);
+  --chart-2: var(--teal);
+  --chart-3: var(--purple);
+  --chart-4: var(--warning);
+  --chart-5: var(--success);
+  --sidebar: var(--card);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--accent);
+  --sidebar-accent-foreground: var(--accent-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+}

@@ -1,0 +1,15 @@
+export const paths = {
+  overview: "/overview",
+  issues: "/issues",
+  students: "/students",
+  student: (id: string) => `/students/${id}`,
+  scenarios: "/scenarios",
+  teams: "/teams",
+  team: (code: string) => `/teams/${code}`,
+  pipeline: "/pipeline",
+  talent: "/talent",
+  compare: "/compare",
+  explore: "/explore",
+  assistant: "/assistant",
+  trust: "/trust",
+} as const

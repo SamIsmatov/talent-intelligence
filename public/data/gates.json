@@ -1,0 +1,98 @@
+[
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Gate Id": "G1",
+    "Gate Triggered": true,
+    "Gate Note": "Sample: production run failed in the demo"
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Gate Id": "G1",
+    "Gate Triggered": false,
+    "Gate Note": null
+  }
+]

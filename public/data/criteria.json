@@ -1,0 +1,1010 @@
+[
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T01",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-MEDIUM-T01",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-KEN-HARD-T01",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T01",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T02",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-MEDIUM-T02",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-TRO-HARD-T02",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-AI -AI-T02",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-KEN-EASY-T03",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-TRO-MEDIUM-T03",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-NOR-HARD-T03",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-TRO-EASY-T04",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-NOR-EASY-T05",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-MED-MEDIUM-T05",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Developing",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 50
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-MED-EASY-T06",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Criterion Id": "E1",
+    "Criterion Name": "Connection & Bronze",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Criterion Id": "E2",
+    "Criterion Name": "Silver conform",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Criterion Id": "E3",
+    "Criterion Name": "Data quality",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Criterion Id": "E4",
+    "Criterion Name": "Gold star schema",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Criterion Id": "E5",
+    "Criterion Name": "Semantic model",
+    "Criterion Level": "Proficient",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 75
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Criterion Id": "E6",
+    "Criterion Name": "Reports",
+    "Criterion Level": "Beginning",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 25
+  },
+  {
+    "Run Code": "SAMPLE-PHA-EASY-T07",
+    "Criterion Id": "E7",
+    "Criterion Name": "Orchestration & logging",
+    "Criterion Level": "Exemplary",
+    "Criterion Justification": "sample justification",
+    "Capped By Gate": null,
+    "Pct": 100
+  }
+]

@@ -1,0 +1,127 @@
+{
+  "D4": {
+    "name": "Flow discipline",
+    "definition": "Share of working days with at most 2 tickets In progress and no In progress ticket left without an update for more than 2 working days.",
+    "ai": false
+  },
+  "D5": {
+    "name": "Rework rate",
+    "definition": "Share of the student's tickets sent back from In review to In progress or reopened after Done.",
+    "ai": false
+  },
+  "Q1": {
+    "name": "First-pass approval",
+    "definition": "Share of the student's tickets the peer reviewer approved on the first review (Approved without an earlier Changes requested).",
+    "ai": false
+  },
+  "P1": {
+    "name": "Ceremony facilitation",
+    "definition": "Scheduled ceremonies of the sprint (board ceremony cards; stand-ups every working day after planning day) held with a transcript: 1 when every member was present, 0.5 when held with members missing, 0 when not held; divided by the ceremonies due so far.",
+    "ai": false
+  },
+  "P2": {
+    "name": "Backlog readiness",
+    "definition": "Share of the sprint's tickets (ceremonies excluded) that had an assignee, story points above 0 and the sprint set when checked: at the end of the sprint's first working day (planning day), or when a ticket entered the sprint later.",
+    "ai": false
+  },
+  "P3": {
+    "name": "Board flow health",
+    "definition": "Team-level share of working days on which no In progress ticket of any member was left without an update for more than 2 working days.",
+    "ai": false
+  },
+  "P4": {
+    "name": "Sprint goal attainment",
+    "definition": "Team indicator T1 of the sprint: share of the tickets planned for the sprint that are Done at its end; scored when the sprint has ended (whole run: over the ended sprints).",
+    "ai": false
+  },
+  "M1": {
+    "name": "Attendance",
+    "definition": "Share of scheduled team ceremonies the student attended for at least 70 % of the meeting, joining within 3 minutes of the start.",
+    "ai": false
+  },
+  "M2": {
+    "name": "Stand-up quality",
+    "definition": "AI rates each stand-up contribution: concrete progress, concrete plan, blockers stated or none, ticket references.",
+    "ai": true
+  },
+  "M3": {
+    "name": "Say-do consistency",
+    "definition": "Share of done statements that match ticket or Git activity within one working day, and of action items and dated plans that show matching activity by their due date.",
+    "ai": false
+  },
+  "G1": {
+    "name": "Technical depth",
+    "definition": "AI rates contributions in planning, refinement and design checkpoints: clarifying questions, proposals with options and trade-offs, references to the brief, primer or data.",
+    "ai": true
+  },
+  "G2": {
+    "name": "Improvement trend",
+    "definition": "Slope of the student's index (without G2) over the sprints of the run so far, in index points per sprint (from sprint 2; runs of 2-5 one-week sprints).",
+    "ai": false
+  },
+  "G3": {
+    "name": "Business insight",
+    "definition": "AI rates the student's contributions to the business-growth track: KPIs or reports proposed, the business question, link to current reports.",
+    "ai": true
+  },
+  "C3": {
+    "name": "Review depth",
+    "definition": "AI rates each review comment: checked in the workspace (not only screenshots), specific findings, actionable requests.",
+    "ai": true
+  },
+  "C4": {
+    "name": "Help given",
+    "definition": "Comments on teammates' tickets, outside formal reviews, that AI classifies as helpful (unblocks, explains, shares a solution), divided by the student's fair share.",
+    "ai": true
+  },
+  "C5": {
+    "name": "Review balance",
+    "definition": "Reviewed at least one data-engineering and one BI ticket in the scenario.",
+    "ai": false
+  },
+  "M4": {
+    "name": "Ticket update quality",
+    "definition": "AI rates the student's own ticket comments (what was done, evidence, next step, questions), combined with cadence: share of In progress days with at least one update.",
+    "ai": true
+  },
+  "M5": {
+    "name": "Blocker transparency",
+    "definition": "Blockers (Blocked status, blocker comment or blocker named in a stand-up) raised within 1 working day of first appearing.",
+    "ai": false
+  },
+  "M6": {
+    "name": "Demo contribution",
+    "definition": "AI rates the student's part of the sprint demo: own work presented, a decision explained, questions answered.",
+    "ai": true
+  },
+  "D1": {
+    "name": "Delivered share",
+    "definition": "Story points of tickets moved to Done in the sprint while assigned to the student, divided by the student's fair share of the team's Done points (team total x the student's engineering capacity / sum of the capacities of the active members; engineer 1, technical PM 0.5, non-technical PM 0 — without a PM this is team total / active members).",
+    "ai": false
+  },
+  "D2": {
+    "name": "Commitment reliability",
+    "definition": "Points assigned to the student at sprint start (plus points picked up during the sprint) that reached Done by sprint end, divided by those points.",
+    "ai": false
+  },
+  "D3": {
+    "name": "Cycle time",
+    "definition": "Median working hours from first In progress to Done per story point, compared with the cohort median.",
+    "ai": false
+  },
+  "Q2": {
+    "name": "Definition-of-Done evidence",
+    "definition": "AI checks the comments of each ticket the student sent to review against the Definition of Done: acceptance criteria covered, evidence linked (run ID, query result, screenshot), design notes updated where relevant, no credentials.",
+    "ai": true
+  },
+  "C1": {
+    "name": "Reviews done",
+    "definition": "Tickets the student reviewed (Peer reviewer = student, decision written by the student) divided by the student's fair share of the team's reviews (team reviews x capacity / sum of capacities, as D1).",
+    "ai": false
+  },
+  "C2": {
+    "name": "Review turnaround",
+    "definition": "Median calendar hours from In review (with the student as reviewer) to the student's Approved or Changes requested decision.",
+    "ai": false
+  }
+}

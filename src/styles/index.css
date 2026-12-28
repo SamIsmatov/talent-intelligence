@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/onest";
+@import "./tokens.css";
+@import "./transitions.css";
+
+@custom-variant dark (&:is(.dark *));
+/* Desktop screens tall enough for a page to fill the window and scroll inside its cards */
+@custom-variant fit (@media (min-width: 1101px) and (min-height: 600px));
+
+@theme {
+  /* Type scale: dense dashboard. These seven sizes are the only ones in use. */
+  --text-xs: 0.6875rem;
+  --text-xs--line-height: 1rem;
+  --text-sm: 0.75rem;
+  --text-sm--line-height: 1.125rem;
+  --text-base: 0.8125rem;
+  --text-base--line-height: 1.25rem;
+  --text-lg: 0.9375rem;
+  --text-lg--line-height: 1.375rem;
+  --text-xl: 1.125rem;
+  --text-xl--line-height: 1.5rem;
+  --text-2xl: 1.375rem;
+  --text-2xl--line-height: 1.75rem;
+  --text-3xl: 1.75rem;
+  --text-3xl--line-height: 2rem;
+}
+
+@theme inline {
+  --font-sans: "Onest Variable", system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+  --font-mono: var(--font-sans);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-heading: var(--heading);
+  --color-brand: var(--brand);
+  --color-brand-foreground: var(--brand-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-field: var(--field);
+  --color-field-hover: var(--field-hover);
+  --color-field-strong: var(--field-strong);
+  --color-grid: var(--grid);
+  --color-ring: var(--ring);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-neutral: var(--neutral);
+  --color-neutral-soft: var(--neutral-soft);
+  --color-neutral-text: var(--neutral-text);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+  --color-info-text: var(--info-text);
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-success-text: var(--success-text);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-warning-text: var(--warning-text);
+  --color-danger: var(--danger);
+  --color-danger-soft: var(--danger-soft);
+  --color-danger-text: var(--danger-text);
+  --color-teal: var(--teal);
+  --color-teal-soft: var(--teal-soft);
+  --color-teal-text: var(--teal-text);
+  --color-purple: var(--purple);
+  --color-purple-soft: var(--purple-soft);
+  --color-purple-text: var(--purple-text);
+  --color-demo-text: var(--demo-text);
+  --color-heat: var(--heat);
+  --color-heat-contrast: var(--heat-contrast);
+  --color-avatar-surface: var(--avatar-surface);
+  --color-avatar-suit: var(--avatar-suit);
+  --color-avatar-tie: var(--avatar-tie);
+  --color-avatar-skin: var(--avatar-skin);
+  --color-avatar-hair: var(--avatar-hair);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.25);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@utility bg-hatch {
+  background: repeating-linear-gradient(135deg, var(--hatch-from) 0 5px, var(--hatch-to) 5px 10px);
+}
+
+@utility bg-demo {
+  background: repeating-linear-gradient(135deg, var(--demo-from) 0 6px, var(--demo-to) 6px 12px);
+}
+
+/* The quiet version of bg-demo, for areas with text on them */
+@utility bg-demo-surface {
+  background: repeating-linear-gradient(
+    135deg,
+    var(--demo-surface-from) 0 8px,
+    var(--demo-surface-to) 8px 16px
+  );
+}
+
+/* Placeholder while data loads: a light band runs over the shape. */
+@utility skeleton-shimmer {
+  background: linear-gradient(100deg, var(--field) 40%, var(--skeleton-shine) 50%, var(--field) 60%);
+  background-size: 250% 100%;
+  animation: skeleton-shimmer 1.3s linear infinite;
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+  }
+}
+
+@keyframes skeleton-shimmer {
+  from {
+    background-position: 125% 0;
+  }
+  to {
+    background-position: -25% 0;
+  }
+}
+
+@layer base {
+  * {
+    @apply outline-ring/50;
+    scrollbar-width: thin;
+    scrollbar-color: var(--neutral) transparent;
+  }
+  html {
+    @apply font-sans;
+  }
+  body {
+    @apply bg-background text-base text-foreground antialiased;
+  }
+}

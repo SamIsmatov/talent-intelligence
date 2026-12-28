@@ -1,0 +1,51 @@
+[
+  {
+    "source": "AI scoring",
+    "status": "ok",
+    "loaded": "2026-12-28T06:00:00",
+    "rows": 1389,
+    "detail": null
+  },
+  {
+    "source": "Assessments",
+    "status": "ok",
+    "loaded": "2026-12-28T06:00:00",
+    "rows": 1707,
+    "detail": null
+  },
+  {
+    "source": "GitHub board and comments",
+    "status": "ok",
+    "loaded": "2026-12-28T06:00:00",
+    "rows": 2777,
+    "detail": null
+  },
+  {
+    "source": "KPI Silver",
+    "status": "ok",
+    "loaded": "2026-12-28T06:00:00",
+    "rows": 1076,
+    "detail": null
+  },
+  {
+    "source": "KPI calculation",
+    "status": "ok",
+    "loaded": "2026-12-28T06:00:00",
+    "rows": 863,
+    "detail": null
+  },
+  {
+    "source": "KPI dimensions",
+    "status": "ok",
+    "loaded": "2026-12-28T06:00:00",
+    "rows": 2647,
+    "detail": null
+  },
+  {
+    "source": "Meetings",
+    "status": "stale",
+    "loaded": "2026-12-25T06:00:00",
+    "rows": 1814,
+    "detail": "Sample: no meeting transcripts for 3 days"
+  }
+]

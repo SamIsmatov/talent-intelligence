@@ -1,0 +1,71 @@
+[
+  {
+    "area": "Technical skills",
+    "group": "Technical",
+    "kpis": [
+      "G1",
+      "Q1",
+      "Q2",
+      "D5"
+    ]
+  },
+  {
+    "area": "Problem solving",
+    "group": "Problem solving",
+    "kpis": [
+      "G3",
+      "M5"
+    ]
+  },
+  {
+    "area": "Communication",
+    "group": "Comm & Collab",
+    "kpis": [
+      "M2",
+      "M4",
+      "M6"
+    ]
+  },
+  {
+    "area": "Collaboration",
+    "group": "Comm & Collab",
+    "kpis": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5"
+    ]
+  },
+  {
+    "area": "Ownership",
+    "group": "Own & Adapt",
+    "kpis": [
+      "D1",
+      "D2",
+      "M3"
+    ]
+  },
+  {
+    "area": "Adaptability & learning",
+    "group": "Own & Adapt",
+    "kpis": [
+      "G2"
+    ]
+  },
+  {
+    "area": "Documentation",
+    "group": null,
+    "kpis": [
+      "Q2",
+      "M4"
+    ]
+  },
+  {
+    "area": "Presentation",
+    "group": null,
+    "kpis": [
+      "M6"
+    ]
+  }
+]

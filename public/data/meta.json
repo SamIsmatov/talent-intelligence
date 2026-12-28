@@ -1,0 +1,22 @@
+{
+  "generated_utc": "2026-12-28 08:00",
+  "source": "SAMPLE DATA (made up, not real students)",
+  "sample": true,
+  "weights": {
+    "Technical": 50,
+    "Problem solving": 20,
+    "Comm & Collab": 15,
+    "Own & Adapt": 15
+  },
+  "fac_weight": 0.6,
+  "pass_mark": 60,
+  "freshness": {
+    "KPI Compute": "2026-12-28T06:00:00",
+    "Board Snapshot": "2026-12-28T07:30:00",
+    "AI Status": "ok",
+    "AI Last Run": "2026-12-28T06:00:00",
+    "Sources Not OK": 1,
+    "Open Alerts": 12,
+    "Open High Alerts": 2
+  }
+}

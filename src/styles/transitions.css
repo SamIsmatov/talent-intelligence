@@ -1,0 +1,418 @@
+/* Native View Transitions for pages, theme switch, and popover/dialog entry. */
+
+@media (min-width: 768px) {
+  html[data-nav] [data-slot="sidebar-container"] {
+    view-transition-name: sidebar;
+  }
+}
+
+html[data-nav] [data-vt="page-frame"] {
+  view-transition-name: page-frame;
+}
+
+html[data-nav] [data-vt="page-title"] {
+  view-transition-name: page-title;
+}
+
+html[data-nav] [data-vt="filter-bar"] {
+  view-transition-name: filter-bar;
+}
+
+html[data-nav] [data-vt="page-body"] {
+  view-transition-name: page-body;
+}
+
+/* Prevent shared detail-element snapshots from floating above menu slides. */
+html[data-nav="down"] [style*="view-transition-name"],
+html[data-nav="up"] [style*="view-transition-name"] {
+  view-transition-name: none !important;
+}
+
+/* Root stays still during page transitions so only the page body moves. */
+html[data-nav]::view-transition-group(root),
+html[data-nav]::view-transition-old(root),
+html[data-nav]::view-transition-new(root) {
+  animation: none;
+}
+
+html[data-nav]::view-transition-old(root) {
+  opacity: 0;
+}
+
+html[data-nav]::view-transition-new(root) {
+  opacity: 1;
+}
+
+/* Sidebar and page frame stand still. */
+::view-transition-group(sidebar) {
+  z-index: 30;
+  animation: none;
+}
+
+::view-transition-old(sidebar) {
+  animation: none;
+  opacity: 0;
+}
+
+::view-transition-new(sidebar) {
+  animation: none;
+  opacity: 1;
+}
+
+::view-transition-group(page-frame) {
+  z-index: 20;
+  animation: none;
+}
+
+/* One after the other, so the two subtitles are never readable on top of each other. */
+::view-transition-old(page-frame),
+::view-transition-new(page-frame) {
+  animation-duration: 90ms;
+  animation-timing-function: ease-out;
+  animation-fill-mode: both;
+}
+
+::view-transition-new(page-frame) {
+  animation-duration: 180ms;
+  animation-delay: 90ms;
+}
+
+::view-transition-group(filter-bar) {
+  z-index: 20;
+  animation-duration: 260ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+::view-transition-old(filter-bar),
+::view-transition-new(filter-bar) {
+  animation-duration: 200ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Page title rolls vertically inside a clipped box without stretching width. */
+::view-transition-group(page-title) {
+  z-index: 21;
+  overflow: clip;
+  animation-duration: 320ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+::view-transition-old(page-title),
+::view-transition-new(page-title) {
+  width: auto;
+  height: 100%;
+  object-fit: none;
+  object-position: left center;
+  mix-blend-mode: normal;
+  animation-duration: 320ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+
+html[data-nav="down"]::view-transition-old(page-title),
+html[data-nav="open"]::view-transition-old(page-title) {
+  animation-name: vt-title-out-up;
+}
+
+html[data-nav="down"]::view-transition-new(page-title),
+html[data-nav="open"]::view-transition-new(page-title) {
+  animation-name: vt-title-in-up;
+}
+
+html[data-nav="up"]::view-transition-old(page-title),
+html[data-nav="close"]::view-transition-old(page-title) {
+  animation-name: vt-title-out-down;
+}
+
+html[data-nav="up"]::view-transition-new(page-title),
+html[data-nav="close"]::view-transition-new(page-title) {
+  animation-name: vt-title-in-down;
+}
+
+/* Menu transitions: old page pushes out and darkens; new slides over with a clipped edge. */
+html[data-nav="down"]::view-transition-group(page-body),
+html[data-nav="up"]::view-transition-group(page-body) {
+  z-index: 10;
+  overflow: clip;
+  animation: none;
+}
+
+html[data-nav="down"]::view-transition-old(page-body),
+html[data-nav="down"]::view-transition-new(page-body),
+html[data-nav="up"]::view-transition-old(page-body),
+html[data-nav="up"]::view-transition-new(page-body) {
+  mix-blend-mode: normal;
+  animation-duration: 420ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+
+html[data-nav="down"]::view-transition-old(page-body) {
+  z-index: 1;
+  animation-name: vt-body-out-down;
+}
+
+html[data-nav="down"]::view-transition-new(page-body) {
+  z-index: 2;
+  animation-name: vt-body-in-down;
+}
+
+html[data-nav="up"]::view-transition-old(page-body) {
+  z-index: 1;
+  animation-name: vt-body-out-up;
+}
+
+html[data-nav="up"]::view-transition-new(page-body) {
+  z-index: 2;
+  animation-name: vt-body-in-up;
+}
+
+/* Detail open / close transitions: page recedes and returns while shared elements travel. */
+html[data-nav="open"]::view-transition-group(page-body),
+html[data-nav="close"]::view-transition-group(page-body) {
+  z-index: 10;
+  animation: none;
+}
+
+html[data-nav="open"]::view-transition-old(page-body),
+html[data-nav="open"]::view-transition-new(page-body),
+html[data-nav="close"]::view-transition-old(page-body),
+html[data-nav="close"]::view-transition-new(page-body) {
+  mix-blend-mode: normal;
+  animation-duration: 360ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  animation-fill-mode: both;
+}
+
+html[data-nav="open"]::view-transition-old(page-body),
+html[data-nav="close"]::view-transition-old(page-body) {
+  z-index: 1;
+  animation-name: vt-body-recede;
+}
+
+html[data-nav="open"]::view-transition-new(page-body),
+html[data-nav="close"]::view-transition-new(page-body) {
+  z-index: 2;
+  animation-name: vt-body-return;
+}
+
+::view-transition-group(student-photo),
+::view-transition-group(student-name),
+::view-transition-group(student-score),
+::view-transition-group(team-title),
+::view-transition-group(team-score) {
+  z-index: 25;
+  animation-duration: 360ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+::view-transition-group(student-photo) {
+  overflow: clip;
+  border-radius: 9999px;
+}
+
+::view-transition-old(student-photo),
+::view-transition-new(student-photo),
+::view-transition-old(student-name),
+::view-transition-new(student-name),
+::view-transition-old(student-score),
+::view-transition-new(student-score),
+::view-transition-old(team-title),
+::view-transition-new(team-title),
+::view-transition-old(team-score),
+::view-transition-new(team-score) {
+  animation-duration: 360ms;
+  animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Theme switch: whole viewport participates in root circular reveal. */
+html[data-theme-transition] *,
+html[data-theme-transition] *::before,
+html[data-theme-transition] *::after {
+  view-transition-name: none !important;
+}
+
+html[data-theme-transition]::view-transition-old(root),
+html[data-theme-transition]::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+html[data-theme-transition]::view-transition-old(root) {
+  z-index: 1;
+}
+
+html[data-theme-transition]::view-transition-new(root) {
+  z-index: 2;
+}
+
+/* Quick filter popovers grow out of their trigger button. */
+[data-collapsible="icon"] [data-slot="sidebar-menu-button"].sidebar-sliding-btn {
+  width: 100% !important;
+}
+
+[data-slot="popover-content"].filter-popover {
+  transform-origin: var(--transform-origin);
+}
+
+[data-slot="popover-content"].filter-popover[data-open] {
+  animation: filter-popover-in 220ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+[data-slot="popover-content"].filter-popover[data-closed] {
+  animation: filter-popover-out 140ms cubic-bezier(0.7, 0, 0.84, 0) both;
+}
+
+@keyframes vt-title-out-up {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+}
+
+@keyframes vt-title-in-up {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes vt-title-out-down {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+}
+
+@keyframes vt-title-in-down {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes vt-body-out-down {
+  from {
+    transform: translateY(0) scale(1);
+    filter: brightness(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-6%) scale(0.96);
+    filter: brightness(0.86);
+    opacity: 0.9;
+  }
+}
+
+@keyframes vt-body-in-down {
+  from {
+    transform: translateY(14%);
+    clip-path: inset(100% 0 0 0 round 0.75rem);
+  }
+  to {
+    transform: translateY(0);
+    clip-path: inset(0 0 0 0 round 0.75rem);
+  }
+}
+
+@keyframes vt-body-out-up {
+  from {
+    transform: translateY(0) scale(1);
+    filter: brightness(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(6%) scale(0.96);
+    filter: brightness(0.86);
+    opacity: 0.9;
+  }
+}
+
+@keyframes vt-body-in-up {
+  from {
+    transform: translateY(-14%);
+    clip-path: inset(0 0 100% 0 round 0.75rem);
+  }
+  to {
+    transform: translateY(0);
+    clip-path: inset(0 0 0 0 round 0.75rem);
+  }
+}
+
+@keyframes vt-body-recede {
+  from {
+    transform: scale(1);
+    filter: brightness(1);
+    opacity: 1;
+  }
+  to {
+    transform: scale(0.96);
+    filter: brightness(0.9);
+    opacity: 0;
+  }
+}
+
+@keyframes vt-body-return {
+  from {
+    transform: scale(0.96);
+    filter: brightness(0.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    filter: brightness(1);
+    opacity: 1;
+  }
+}
+
+@keyframes filter-popover-in {
+  from {
+    opacity: 0;
+    transform: scale(0.86);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes filter-popover-out {
+  from {
+    opacity: 1;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation: none !important;
+    animation-duration: 0s !important;
+  }
+
+  [data-slot="popover-content"].filter-popover[data-open],
+  [data-slot="popover-content"].filter-popover[data-closed] {
+    animation: none !important;
+  }
+}
